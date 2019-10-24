@@ -9,7 +9,7 @@
 
 ## The summary of the libraries
 `Rechart, Nivo, React-chartjs-2, Victory`: 
-They are built on React. We use the latest version of React. It might be difficult for us to maintain it if these library don't update their React version. We prefer to choose a pure js library.
+They are built on React. We use the latest version of React. It might be difficult for us to maintain it if these libraries don't update their React version. We prefer to choose a pure js library.
 
 `billboard.js`: 
 It only supports the basic type of chart and doesn't support the modern visualization chart type such as sparkline.
