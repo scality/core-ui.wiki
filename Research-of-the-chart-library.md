@@ -9,12 +9,12 @@
 
 ## The summary of the libraries
 `Rechart, Nivo, React-chartjs-2, Victory`: 
-They are built on React. It will be difficult for us to maintain it later. We prefer to choose a pure js library.
+They are built on React. We use the latest version of React. It might be difficult for us to maintain it if these library don't update their React version. We prefer to choose a pure js library.
 
 `billboard.js`: 
-It only supports the basic type of chart and doesn't support the modern visualization chart type such as sparkline which will be our use case.
+It only supports the basic type of chart and doesn't support the modern visualization chart type such as sparkline.
 
-**Vega-lite**: The best library so far
+**Vega-lite**: Our solution!
 * Vega-Lite builds on the top of d3 with a declarative language. 
 * Vega-Lite makes visualizations more reusable and shareable.
 * Vega-Lite supports a wide type of chart.
