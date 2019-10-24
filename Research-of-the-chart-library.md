@@ -1,6 +1,3 @@
-Research of the chart library
-=======
-
 ## Criteria to evaluate chart library
 - Integration
 - Usability
