@@ -48,7 +48,7 @@ const languages = [
 
 ```
 
-After: toggleVisible, languages, applications, help, user are removed
+After: toggleVisible, languages, applications, help, user are removed. `switching languages` should be implemented on the client side now.
 
 ```
 const rightActions = [
