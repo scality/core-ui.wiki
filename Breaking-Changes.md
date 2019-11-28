@@ -4,6 +4,7 @@ Version: 0.2.0 => 0.3.0
 **Navbar**:
 
 Before:
+
 `
 const applications = [
   { label: "Hyperdrive UI", onClick: action("Hyperdrive UI clicked") }
@@ -34,17 +35,17 @@ const languages = [
     selected: true
   }
 ];
+<Navbar
+  onToggleClick={action("toggle clicked")}
+  toggleVisible={true}
+  productName={"Hardware UI"}
+  languages={languages}
+  applications={applications}
+  help={help}
+  user={user}
+  tabs={tabs}
+/>
 
-     <Navbar
-        onToggleClick={action("toggle clicked")}
-        toggleVisible={true}
-        productName={"Hardware UI"}
-        languages={languages}
-        applications={applications}
-        help={help}
-        user={user}
-        tabs={tabs}
-      />
 `
 
 After: toggleVisible, languages, applications, help, user are removed
@@ -91,11 +92,11 @@ const rightActions = [
     items: [{ label: "Log out", onClick: action("Logout clicked") }]
   }
 ];
-
-    <Navbar
-        onToggleClick={action("toggle clicked")}
-        productName={"Hardware UI"}
-        rightActions={rightActions}
-        tabs={tabs}
-      />
+ 
+<Navbar
+  onToggleClick={action("toggle clicked")}
+  productName={"Hardware UI"}
+  rightActions={rightActions}
+  tabs={tabs}
+/>
 `
