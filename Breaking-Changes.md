@@ -5,7 +5,7 @@ Version: 0.2.0 => 0.3.0
 
 Before:
 
-`
+```
 const applications = [
   { label: "Hyperdrive UI", onClick: action("Hyperdrive UI clicked") }
 ];
@@ -46,11 +46,11 @@ const languages = [
   tabs={tabs}
 />
 
-`
+```
 
 After: toggleVisible, languages, applications, help, user are removed
 
-`
+```
 const rightActions = [
   {
     type: "dropdown",
@@ -99,4 +99,4 @@ const rightActions = [
   rightActions={rightActions}
   tabs={tabs}
 />
-`
+```
