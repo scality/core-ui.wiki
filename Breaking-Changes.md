@@ -103,7 +103,7 @@ const rightActions = [
 
 # Version: 0.3.0 => 0.4.0  
 **Theme**:
-Update the color palette
+Please update or customerize the color palette for the light/dark theme
 ```
 const themes = [
   {
