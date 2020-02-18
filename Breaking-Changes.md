@@ -1,4 +1,4 @@
-**Please upgrade the version and mention all the Breaking Changes here:**
+**Please upgrade the version and mention all the Breaking Changes here**
 
 # Version: 0.2.0 => 0.3.0  
 **Navbar**:
