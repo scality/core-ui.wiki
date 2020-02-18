@@ -1,6 +1,6 @@
-Please upgrade the version and mention all the Breaking Changes here:
+**Please upgrade the version and mention all the Breaking Changes here:**
 
-Version: 0.2.0 => 0.3.0  
+# Version: 0.2.0 => 0.3.0  
 **Navbar**:
 
 Before:
@@ -101,8 +101,9 @@ const rightActions = [
 />
 ```
 
-Version: 0.3.0 => 0.4.0  
+# Version: 0.3.0 => 0.4.0  
 **Theme**:
+Update the color palette
 ```
 const themes = [
   {
